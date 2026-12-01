@@ -1,7 +1,7 @@
 {
   "version": 1,
   "rules_version": "2026-05-17-platform-refactor",
-  "updated_at": "2026-11-01T09:19:36.885943+00:00",
+  "updated_at": "2026-12-01T19:23:14.638014+00:00",
   "entries": {
     "obra/superpowers": {
       "timestamp": "2026-05-17T11:35:04.821063+00:00",
@@ -2047,6 +2047,84 @@
         ],
         "language": "TypeScript"
       }
+    },
+    "citrolabs/ego-lite": {
+      "timestamp": "2026-12-01T19:23:14.637887+00:00",
+      "original": {
+        "platform": "Web",
+        "type": "自动化 / 工作流",
+        "ecology": "Agent-skills",
+        "ecology_role": "脚本 / Script"
+      },
+      "corrected": {
+        "platform": "其他 / 未分类",
+        "type": "自动化 / 工作流",
+        "ecology": "Agent-skills",
+        "ecology_role": "脚本 / Script"
+      },
+      "source": "auto_fix",
+      "rules_version": "2026-05-17-platform-refactor",
+      "item_features": {
+        "name": "ego-lite",
+        "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
+        "topics": [
+          "agent-skills",
+          "ai-agent",
+          "automation",
+          "browser",
+          "browser-automation",
+          "claude-code",
+          "codex",
+          "hermes-agent",
+          "skills",
+          "skills-sh"
+        ],
+        "language": "JavaScript"
+      }
+    },
+    "morluto/rea": {
+      "timestamp": "2026-12-01T19:23:14.637910+00:00",
+      "original": {
+        "platform": "Android",
+        "type": "Web 前端",
+        "ecology": "Agent-skills",
+        "ecology_role": "核心 / Core"
+      },
+      "corrected": {
+        "platform": "其他 / 未分类",
+        "type": "Web 前端",
+        "ecology": "Agent-skills",
+        "ecology_role": "核心 / Core"
+      },
+      "source": "auto_fix",
+      "rules_version": "2026-05-17-platform-refactor",
+      "item_features": {
+        "name": "rea",
+        "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
+        "topics": [
+          "agent-skills",
+          "ai",
+          "android",
+          "claude-code",
+          "cli",
+          "cpp",
+          "dsh-plugin",
+          "html",
+          "java",
+          "javascript",
+          "linux",
+          "mcp",
+          "nodejs",
+          "python",
+          "rea",
+          "react",
+          "rust",
+          "security",
+          "touhou",
+          "typescript"
+        ],
+        "language": "TypeScript"
+      }
     }
   },
   "patterns": {
@@ -2079,10 +2157,11 @@
       },
       "Android": {
         "跨平台": 3,
-        "其他 / 未分类": 1
+        "其他 / 未分类": 2
       },
       "Web": {
-        "跨平台": 11
+        "跨平台": 11,
+        "其他 / 未分类": 1
       },
       "其他 / 未分类": {
         "Windows": 1
