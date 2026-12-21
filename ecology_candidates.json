@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T17:28:54.982026+00:00",
+  "updated_at": "2026-12-21T08:58:34.592114+00:00",
   "candidates": {
     "Android": {
       "status": "rejected",
@@ -8,7 +8,7 @@
       "last_seen": "2026-05-17T11:35:01.472286+00:00",
       "appear_count": 3,
       "consecutive_runs": 0,
-      "missed_runs": 46,
+      "missed_runs": 47,
       "confidence_history": [
         1.0,
         1.0,
@@ -45,7 +45,7 @@
       "last_seen": "2026-05-17T11:35:01.472286+00:00",
       "appear_count": 3,
       "consecutive_runs": 0,
-      "missed_runs": 46,
+      "missed_runs": 47,
       "confidence_history": [
         1.0,
         1.0,
@@ -82,7 +82,7 @@
       "last_seen": "2026-05-17T11:35:01.472286+00:00",
       "appear_count": 3,
       "consecutive_runs": 0,
-      "missed_runs": 46,
+      "missed_runs": 47,
       "confidence_history": [
         0.7,
         0.7,
@@ -119,7 +119,7 @@
       "last_seen": "2026-05-17T11:35:01.472286+00:00",
       "appear_count": 3,
       "consecutive_runs": 0,
-      "missed_runs": 46,
+      "missed_runs": 47,
       "confidence_history": [
         0.4,
         0.4,
@@ -151,7 +151,7 @@
       "last_seen": "2026-05-17T11:35:01.472286+00:00",
       "appear_count": 3,
       "consecutive_runs": 0,
-      "missed_runs": 46,
+      "missed_runs": 47,
       "confidence_history": [
         0.4,
         0.4,
@@ -183,7 +183,7 @@
       "last_seen": "2026-12-07T11:36:41.319672+00:00",
       "appear_count": 30,
       "consecutive_runs": 0,
-      "missed_runs": 1,
+      "missed_runs": 2,
       "confidence_history": [
         0.3,
         0.3,
@@ -277,7 +277,7 @@
       "last_seen": "2026-10-26T07:49:59.000940+00:00",
       "appear_count": 29,
       "consecutive_runs": 0,
-      "missed_runs": 9,
+      "missed_runs": 10,
       "confidence_history": [
         0.3,
         0.3,
@@ -372,7 +372,7 @@
       "last_seen": "2026-05-17T11:35:01.472286+00:00",
       "appear_count": 3,
       "consecutive_runs": 0,
-      "missed_runs": 46,
+      "missed_runs": 47,
       "confidence_history": [
         0.3,
         0.3,
@@ -404,7 +404,7 @@
       "last_seen": "2026-05-17T12:11:34.110410+00:00",
       "appear_count": 2,
       "consecutive_runs": 0,
-      "missed_runs": 45,
+      "missed_runs": 46,
       "confidence_history": [
         0.3,
         0.4
@@ -434,7 +434,7 @@
       "last_seen": "2026-05-17T12:11:34.110410+00:00",
       "appear_count": 2,
       "consecutive_runs": 0,
-      "missed_runs": 45,
+      "missed_runs": 46,
       "confidence_history": [
         0.3,
         0.4
@@ -464,7 +464,7 @@
       "last_seen": "2026-05-17T11:35:01.472286+00:00",
       "appear_count": 2,
       "consecutive_runs": 0,
-      "missed_runs": 46,
+      "missed_runs": 47,
       "confidence_history": [
         0.8,
         0.8
@@ -494,7 +494,7 @@
       "last_seen": "2026-05-17T11:35:01.472286+00:00",
       "appear_count": 2,
       "consecutive_runs": 0,
-      "missed_runs": 46,
+      "missed_runs": 47,
       "confidence_history": [
         0.3,
         0.3
@@ -524,7 +524,7 @@
       "last_seen": "2026-05-17T12:11:34.110410+00:00",
       "appear_count": 1,
       "consecutive_runs": 0,
-      "missed_runs": 45,
+      "missed_runs": 46,
       "confidence_history": [
         0.3
       ],
@@ -552,7 +552,7 @@
       "last_seen": "2026-05-17T12:11:34.110410+00:00",
       "appear_count": 1,
       "consecutive_runs": 0,
-      "missed_runs": 45,
+      "missed_runs": 46,
       "confidence_history": [
         0.3
       ],
@@ -580,7 +580,7 @@
       "last_seen": "2026-05-17T12:11:34.110410+00:00",
       "appear_count": 1,
       "consecutive_runs": 0,
-      "missed_runs": 45,
+      "missed_runs": 46,
       "confidence_history": [
         0.3
       ],
@@ -608,7 +608,7 @@
       "last_seen": "2026-05-17T12:11:34.110410+00:00",
       "appear_count": 1,
       "consecutive_runs": 0,
-      "missed_runs": 45,
+      "missed_runs": 46,
       "confidence_history": [
         0.3
       ],
@@ -636,7 +636,7 @@
       "last_seen": "2026-05-17T12:11:34.110410+00:00",
       "appear_count": 1,
       "consecutive_runs": 0,
-      "missed_runs": 45,
+      "missed_runs": 46,
       "confidence_history": [
         0.3
       ],
@@ -664,7 +664,7 @@
       "last_seen": "2026-05-18T16:46:55.014161+00:00",
       "appear_count": 9,
       "consecutive_runs": 0,
-      "missed_runs": 36,
+      "missed_runs": 37,
       "confidence_history": [
         0.3,
         0.3,
@@ -709,11 +709,12 @@
     "Mpv": {
       "status": "rejected",
       "first_seen": "2026-05-18T16:46:55.014161+00:00",
-      "last_seen": "2026-12-14T17:28:54.981882+00:00",
-      "appear_count": 37,
-      "consecutive_runs": 36,
+      "last_seen": "2026-12-21T08:58:34.591810+00:00",
+      "appear_count": 38,
+      "consecutive_runs": 37,
       "missed_runs": 0,
       "confidence_history": [
+        0.5,
         0.5,
         0.5,
         0.5,
@@ -752,6 +753,7 @@
         0.5
       ],
       "project_count_history": [
+        5,
         5,
         5,
         5,
@@ -821,11 +823,12 @@
     "Bangumi": {
       "status": "expired",
       "first_seen": "2026-05-18T16:46:55.014161+00:00",
-      "last_seen": "2026-12-14T17:28:54.981882+00:00",
-      "appear_count": 32,
-      "consecutive_runs": 25,
+      "last_seen": "2026-12-21T08:58:34.591810+00:00",
+      "appear_count": 33,
+      "consecutive_runs": 26,
       "missed_runs": 0,
       "confidence_history": [
+        0.5,
         0.5,
         0.5,
         0.5,
@@ -891,6 +894,7 @@
         5,
         5,
         5,
+        5,
         5
       ],
       "suggested_patterns": {
@@ -922,11 +926,12 @@
     "Clash": {
       "status": "rejected",
       "first_seen": "2026-05-18T16:46:55.014161+00:00",
-      "last_seen": "2026-12-14T17:28:54.981882+00:00",
-      "appear_count": 32,
-      "consecutive_runs": 9,
+      "last_seen": "2026-12-21T08:58:34.591810+00:00",
+      "appear_count": 33,
+      "consecutive_runs": 10,
       "missed_runs": 0,
       "confidence_history": [
+        0.4,
         0.4,
         0.4,
         0.4,
@@ -960,6 +965,7 @@
         0.4
       ],
       "project_count_history": [
+        4,
         4,
         4,
         4,
@@ -1023,9 +1029,9 @@
     "Typora": {
       "status": "rejected",
       "first_seen": "2026-05-18T16:46:55.014161+00:00",
-      "last_seen": "2026-12-14T17:28:54.981882+00:00",
-      "appear_count": 37,
-      "consecutive_runs": 36,
+      "last_seen": "2026-12-21T08:58:34.591810+00:00",
+      "appear_count": 38,
+      "consecutive_runs": 37,
       "missed_runs": 0,
       "confidence_history": [
         0.4,
@@ -1034,6 +1040,7 @@
         0.4,
         0.4,
         0.4,
+        0.5,
         0.5,
         0.5,
         0.5,
@@ -1072,6 +1079,7 @@
         4,
         4,
         4,
+        5,
         5,
         5,
         5,
@@ -1134,9 +1142,9 @@
     "Clash-meta": {
       "status": "expired",
       "first_seen": "2026-05-18T16:46:55.014161+00:00",
-      "last_seen": "2026-12-14T17:28:54.981882+00:00",
-      "appear_count": 32,
-      "consecutive_runs": 9,
+      "last_seen": "2026-12-21T08:58:34.591810+00:00",
+      "appear_count": 33,
+      "consecutive_runs": 10,
       "missed_runs": 0,
       "confidence_history": [
         0.4,
@@ -1167,6 +1175,7 @@
         0.6,
         0.6,
         0.6,
+        0.7,
         0.7,
         0.7,
         0.7,
@@ -1204,6 +1213,7 @@
         7,
         7,
         7,
+        7,
         7
       ],
       "suggested_patterns": {
@@ -1233,7 +1243,7 @@
       "last_seen": "2026-05-18T16:46:55.014161+00:00",
       "appear_count": 1,
       "consecutive_runs": 0,
-      "missed_runs": 36,
+      "missed_runs": 37,
       "confidence_history": [
         0.4
       ],
@@ -1266,7 +1276,7 @@
       "last_seen": "2026-05-18T16:46:55.014161+00:00",
       "appear_count": 1,
       "consecutive_runs": 0,
-      "missed_runs": 36,
+      "missed_runs": 37,
       "confidence_history": [
         0.3
       ],
@@ -1298,7 +1308,7 @@
       "last_seen": "2026-05-18T16:46:55.014161+00:00",
       "appear_count": 1,
       "consecutive_runs": 0,
-      "missed_runs": 36,
+      "missed_runs": 37,
       "confidence_history": [
         0.3
       ],
@@ -1330,7 +1340,7 @@
       "last_seen": "2026-06-29T07:04:58.053931+00:00",
       "appear_count": 6,
       "consecutive_runs": 0,
-      "missed_runs": 30,
+      "missed_runs": 31,
       "confidence_history": [
         0.3,
         0.3,
@@ -1372,7 +1382,7 @@
       "last_seen": "2026-06-29T07:04:58.053931+00:00",
       "appear_count": 6,
       "consecutive_runs": 0,
-      "missed_runs": 30,
+      "missed_runs": 31,
       "confidence_history": [
         0.3,
         0.3,
@@ -1411,9 +1421,9 @@
     "Blog": {
       "status": "candidate",
       "first_seen": "2026-06-01T07:26:23.295200+00:00",
-      "last_seen": "2026-12-14T17:28:54.981882+00:00",
-      "appear_count": 23,
-      "consecutive_runs": 14,
+      "last_seen": "2026-12-21T08:58:34.591810+00:00",
+      "appear_count": 24,
+      "consecutive_runs": 15,
       "missed_runs": 0,
       "confidence_history": [
         0.3,
@@ -1421,6 +1431,7 @@
         0.3,
         0.3,
         0.3,
+        0.4,
         0.4,
         0.4,
         0.4,
@@ -1446,6 +1457,7 @@
         3,
         3,
         3,
+        4,
         4,
         4,
         4,
@@ -1491,7 +1503,7 @@
       "last_seen": "2026-06-29T07:04:58.053931+00:00",
       "appear_count": 4,
       "consecutive_runs": 0,
-      "missed_runs": 30,
+      "missed_runs": 31,
       "confidence_history": [
         0.3,
         0.3,
@@ -1529,7 +1541,7 @@
       "last_seen": "2026-09-28T08:43:35.917393+00:00",
       "appear_count": 16,
       "consecutive_runs": 0,
-      "missed_runs": 14,
+      "missed_runs": 15,
       "confidence_history": [
         0.4,
         0.4,
@@ -1592,7 +1604,7 @@
       "last_seen": "2026-07-27T06:01:09.968573+00:00",
       "appear_count": 5,
       "consecutive_runs": 0,
-      "missed_runs": 25,
+      "missed_runs": 26,
       "confidence_history": [
         0.3,
         0.3,
@@ -1632,7 +1644,7 @@
       "last_seen": "2026-11-30T11:39:26.086794+00:00",
       "appear_count": 14,
       "consecutive_runs": 0,
-      "missed_runs": 3,
+      "missed_runs": 4,
       "confidence_history": [
         0.3,
         0.4,
@@ -1692,7 +1704,7 @@
       "last_seen": "2026-09-28T08:43:35.917393+00:00",
       "appear_count": 8,
       "consecutive_runs": 0,
-      "missed_runs": 14,
+      "missed_runs": 15,
       "confidence_history": [
         0.4,
         0.4,
@@ -1747,7 +1759,7 @@
       "last_seen": "2026-11-30T11:39:26.086794+00:00",
       "appear_count": 8,
       "consecutive_runs": 0,
-      "missed_runs": 3,
+      "missed_runs": 4,
       "confidence_history": [
         0.5,
         0.5,
@@ -1797,7 +1809,7 @@
       "last_seen": "2026-10-26T07:49:59.000940+00:00",
       "appear_count": 5,
       "consecutive_runs": 0,
-      "missed_runs": 9,
+      "missed_runs": 10,
       "confidence_history": [
         0.3,
         0.3,
@@ -1837,7 +1849,7 @@
       "last_seen": "2026-10-26T07:49:59.000940+00:00",
       "appear_count": 5,
       "consecutive_runs": 0,
-      "missed_runs": 9,
+      "missed_runs": 10,
       "confidence_history": [
         0.3,
         0.3,
@@ -1874,11 +1886,12 @@
     "Image-viewer": {
       "status": "candidate",
       "first_seen": "2026-11-16T09:47:31.801065+00:00",
-      "last_seen": "2026-12-14T17:28:54.981882+00:00",
-      "appear_count": 6,
-      "consecutive_runs": 6,
+      "last_seen": "2026-12-21T08:58:34.591810+00:00",
+      "appear_count": 7,
+      "consecutive_runs": 7,
       "missed_runs": 0,
       "confidence_history": [
+        0.4,
         0.4,
         0.4,
         0.4,
@@ -1887,6 +1900,7 @@
         0.4
       ],
       "project_count_history": [
+        4,
         4,
         4,
         4,
@@ -1917,16 +1931,18 @@
     "Ai-agent": {
       "status": "candidate",
       "first_seen": "2026-11-16T09:47:31.801065+00:00",
-      "last_seen": "2026-12-14T17:28:54.981882+00:00",
-      "appear_count": 3,
-      "consecutive_runs": 1,
+      "last_seen": "2026-12-21T08:58:34.591810+00:00",
+      "appear_count": 4,
+      "consecutive_runs": 2,
       "missed_runs": 0,
       "confidence_history": [
+        0.4,
         0.4,
         0.4,
         0.4
       ],
       "project_count_history": [
+        4,
         4,
         4,
         4
@@ -1955,16 +1971,18 @@
     "Obs": {
       "status": "rejected",
       "first_seen": "2026-11-30T11:39:26.086794+00:00",
-      "last_seen": "2026-12-14T17:28:54.981882+00:00",
-      "appear_count": 4,
-      "consecutive_runs": 3,
+      "last_seen": "2026-12-21T08:58:34.591810+00:00",
+      "appear_count": 5,
+      "consecutive_runs": 4,
       "missed_runs": 0,
       "confidence_history": [
+        0.4,
         0.4,
         0.4,
         0.4
       ],
       "project_count_history": [
+        4,
         4,
         4,
         4
@@ -1996,16 +2014,18 @@
     "Audio-player": {
       "status": "watchlist",
       "first_seen": "2026-12-01T19:23:07.211678+00:00",
-      "last_seen": "2026-12-14T17:28:54.981882+00:00",
-      "appear_count": 3,
-      "consecutive_runs": 3,
+      "last_seen": "2026-12-21T08:58:34.591810+00:00",
+      "appear_count": 4,
+      "consecutive_runs": 4,
       "missed_runs": 0,
       "confidence_history": [
+        0.5,
         0.5,
         0.5,
         0.5
       ],
       "project_count_history": [
+        5,
         5,
         5,
         5
